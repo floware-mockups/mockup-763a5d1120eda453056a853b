@@ -1,0 +1,245 @@
+{
+  "title": "Gestione manutenzioni del verde pubblico",
+  "description": "Segui le richieste di intervento, assegna priorità e quartiere e consulta lo stato delle attività.",
+  "accent": "emerald",
+  "pages": [
+    {
+      "id": "richieste-in-corso",
+      "title": "Richieste in corso",
+      "description": "Bacheca delle manutenzioni, ordinate per fase e priorità.",
+      "metrics": [
+        {
+          "label": "Richieste aperte",
+          "value": "8"
+        },
+        {
+          "label": "Priorità alta",
+          "value": "2"
+        },
+        {
+          "label": "In lavorazione",
+          "value": "3"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Giardino delle Lanterne",
+          "Vela Alta",
+          "Potatura siepi",
+          "Alta",
+          "Da assegnare"
+        ],
+        [
+          "Parco dei Nembi",
+          "Nubi Est",
+          "Riparazione irrigazione",
+          "Media",
+          "In verifica"
+        ],
+        [
+          "Bosco delle Sorgenti",
+          "Lumo Nord",
+          "Rimozione ramo caduto",
+          "Alta",
+          "In lavorazione"
+        ],
+        [
+          "Orto delle Brume",
+          "Vela Alta",
+          "Sfalcio prato",
+          "Bassa",
+          "Programmato"
+        ],
+        [
+          "Parco delle Conchiglie",
+          "Nubi Est",
+          "Manutenzione panchine",
+          "Media",
+          "Da assegnare"
+        ],
+        [
+          "Giardino dei Rivi",
+          "Lumo Nord",
+          "Controllo giochi",
+          "Media",
+          "In lavorazione"
+        ],
+        [
+          "Viale delle Felci",
+          "Vela Bassa",
+          "Raccolta foglie",
+          "Bassa",
+          "Programmato"
+        ],
+        [
+          "Prato dei Ciliegi",
+          "Nubi Ovest",
+          "Ripristino aiuola",
+          "Media",
+          "In lavorazione"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Priorità",
+        "Stato"
+      ]
+    },
+    {
+      "id": "segnalazioni-ricevute",
+      "title": "Segnalazioni ricevute",
+      "description": "Elenco delle richieste appena registrate, con riferimento al luogo e al problema segnalato.",
+      "metrics": [
+        {
+          "label": "Nuove oggi",
+          "value": "3"
+        },
+        {
+          "label": "Da valutare",
+          "value": "4"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Problema segnalato",
+        "Priorità",
+        "Data ricezione"
+      ],
+      "rows": [
+        [
+          "Giardino delle Lanterne",
+          "Vela Alta",
+          "Rami bassi sul vialetto",
+          "Media",
+          "12/06/2026"
+        ],
+        [
+          "Parco dei Nembi",
+          "Nubi Est",
+          "Irrigatore fuori uso",
+          "Alta",
+          "12/06/2026"
+        ],
+        [
+          "Bosco delle Sorgenti",
+          "Lumo Nord",
+          "Cestino danneggiato",
+          "Bassa",
+          "11/06/2026"
+        ],
+        [
+          "Orto delle Brume",
+          "Vela Alta",
+          "Erba alta vicino al passaggio",
+          "Media",
+          "11/06/2026"
+        ],
+        [
+          "Parco delle Conchiglie",
+          "Nubi Est",
+          "Panchina instabile",
+          "Alta",
+          "10/06/2026"
+        ],
+        [
+          "Giardino dei Rivi",
+          "Lumo Nord",
+          "Rami da raccogliere",
+          "Bassa",
+          "10/06/2026"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Problema segnalato",
+        "Priorità",
+        "Data ricezione"
+      ]
+    },
+    {
+      "id": "pianificazione-interventi",
+      "title": "Pianificazione interventi",
+      "description": "Interventi assegnati alle squadre inventate, con finestra prevista e avanzamento.",
+      "metrics": [
+        {
+          "label": "Interventi programmati",
+          "value": "6"
+        },
+        {
+          "label": "Conclusi",
+          "value": "2"
+        }
+      ],
+      "columns": [
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Squadra",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "Viale delle Felci",
+          "Vela Bassa",
+          "Raccolta foglie",
+          "Squadra Lumo",
+          "Programmato"
+        ],
+        [
+          "Prato dei Ciliegi",
+          "Nubi Ovest",
+          "Ripristino aiuola",
+          "Squadra Vela",
+          "In lavorazione"
+        ],
+        [
+          "Giardino dei Rivi",
+          "Lumo Nord",
+          "Controllo giochi",
+          "Squadra Nubi",
+          "In verifica"
+        ],
+        [
+          "Parco delle Conchiglie",
+          "Nubi Est",
+          "Manutenzione panchine",
+          "Squadra Lumo",
+          "Programmato"
+        ],
+        [
+          "Orto delle Brume",
+          "Vela Alta",
+          "Sfalcio prato",
+          "Squadra Vela",
+          "Concluso"
+        ],
+        [
+          "Bosco delle Sorgenti",
+          "Lumo Nord",
+          "Rimozione ramo caduto",
+          "Squadra Nubi",
+          "Concluso"
+        ]
+      ],
+      "form": [
+        "Area verde",
+        "Quartiere",
+        "Intervento",
+        "Squadra",
+        "Stato"
+      ]
+    }
+  ],
+  "layout": "bacheca"
+}
